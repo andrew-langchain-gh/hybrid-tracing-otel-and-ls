@@ -1,0 +1,15 @@
+[project]
+name = "test-otel-only-tracing"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langsmith[otel]>=0.7.36",
+    "openai>=2.32.0",
+    "python-dotenv>=1.2.2",
+]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
